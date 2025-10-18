@@ -222,7 +222,7 @@ export default function LandingPage() {
         </section>
 
         {/* Features Section - Bento Grid Style */}
-        <section className="py-32 md:py-48 relative">
+        <section id="features" className="py-32 md:py-48 relative">
           <div className="container-app">
             {/* Section Header */}
             <motion.div
@@ -267,7 +267,10 @@ export default function LandingPage() {
         </section>
 
         {/* How It Works - Visual Timeline */}
-        <section className="py-32 md:py-48 bg-gradient-to-b from-transparent via-muted/20 to-transparent">
+        <section
+          id="how-it-works"
+          className="py-32 md:py-48 bg-gradient-to-b from-transparent via-muted/20 to-transparent"
+        >
           <div className="container-app">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -297,7 +300,10 @@ export default function LandingPage() {
         </section>
 
         {/* Final CTA - Bold & Confident */}
-        <section className="py-32 md:py-48 relative overflow-hidden">
+        <section
+          id="get-started"
+          className="py-32 md:py-48 relative overflow-hidden"
+        >
           <motion.div
             animate={{
               scale: [1, 1.2, 1],

@@ -310,6 +310,5 @@ export default function Navbar() {
 const navLinks = [
   { label: "Features", href: "#features" },
   { label: "How It Works", href: "#how-it-works" },
-  { label: "Pricing", href: "#pricing" },
-  { label: "Documentation", href: "#docs" },
+  { label: "Get Started", href: "#get-started" },
 ];
